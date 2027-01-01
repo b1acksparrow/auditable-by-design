@@ -6,7 +6,7 @@ Reference implementation, measurements and manuscript sources for
 
 `paper/` and `submission/` hold the October 2026 version of the manuscript, under its earlier title
 *Auditable by Design: Secure AI-Assisted Migration to Post-Quantum Cryptography*. The current preprint
-(January 2027) revises the text and adds the follow-up runs described below. It cites the code at commit
+(January 2027, [doi:10.5281/zenodo.25864582](https://doi.org/10.5281/zenodo.25864582)) revises the text and adds the follow-up runs described below. It cites the code at commit
 `4530429`; only this README has changed since.
 
 ```
@@ -63,7 +63,7 @@ records, transcripts and signed archives, the analysis scripts, and the scripts 
 transcripts and re-verify the retained archives. Its `followup-experiment/README.md` lists the files and the
 commands. Two of the three runs import this repository unchanged.
 
-SHA-256: `5749ebbc173711186f661f073059fe738a2ce83a85a428241eac9544045bbe2f`
+SHA-256: `fba60a183c6976a6d1281eeae3b2655f643ed199fc9b8a148b63dcf68b34229b`
 
 ## What the implementation enforces
 
@@ -138,6 +138,7 @@ author. `paper/IEEEtran.cls` is distributed under the LaTeX Project Public Licen
   title  = {Auditable by Design: Authorizing and Verifying {AI}-Assisted Migration to Post-Quantum Cryptography},
   year   = {2027},
   note   = {Preprint},
+  doi    = {10.5281/zenodo.25864582},
   url    = {https://github.com/b1acksparrow/auditable-by-design}
 }
 ```
