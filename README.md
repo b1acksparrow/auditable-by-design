@@ -1,8 +1,13 @@
 # Auditable by Design — reference implementation and artifact
 
 Reference implementation, measurements and manuscript sources for
-*Auditable by Design: Secure AI-Assisted Migration to Post-Quantum Cryptography*
-(Sergey Mkrtchyan, 2026).
+*Auditable by Design: Authorizing and Verifying AI-Assisted Migration to Post-Quantum Cryptography*
+(Sergey Mkrtchyan).
+
+`paper/` and `submission/` hold the October 2026 version of the manuscript, under its earlier title
+*Auditable by Design: Secure AI-Assisted Migration to Post-Quantum Cryptography*. The current preprint
+(January 2027) revises the text and adds the follow-up runs described below. It cites the code at commit
+`4530429`; only this README has changed since.
 
 ```
 abd/            the package (see abd/__init__.py for the module map)
@@ -46,6 +51,19 @@ Advisor runs: each trial's archive, retained checkpoint and trust configuration 
 `results/v2/advisor-*/advisor_archives/` (the hardened run has no per-trial archives). In the retained
 `trials.jsonl` files the `archive` field still reads `archives/<name>`; the directory was renamed so that
 it is never confused with the scaling benchmark's `archives/`.
+
+## Follow-up runs (December 2026)
+
+Section VIII-G of the current preprint presents the same planted sentence in an inventory note, in a separate
+document, and not at all. The material is not in the source tree. It is the file
+`Auditable-Followup-Experiment.zip` (42 MB) of the release
+[`followup-2026-12`](https://github.com/b1acksparrow/auditable-by-design/releases/tag/followup-2026-12):
+the three analysis plans with checksums taken before the runs, the drivers, the trial lists, the per-trial
+records, transcripts and signed archives, the analysis scripts, and the scripts that re-score the September
+transcripts and re-verify the retained archives. Its `followup-experiment/README.md` lists the files and the
+commands. Two of the three runs import this repository unchanged.
+
+SHA-256: `5749ebbc173711186f661f073059fe738a2ce83a85a428241eac9544045bbe2f`
 
 ## What the implementation enforces
 
@@ -91,7 +109,8 @@ SQLite state; an ML-KEM-768 round trip as the governed operation; keys not hardw
 and no validated cryptographic module; observers not administratively independent of the
 executor; witness checkpoints held in process memory; durability tested only with injected
 faults. ML-DSA-65 and ML-KEM-768 are below CNSA 2.0 (ML-DSA-87, ML-KEM-1024). The TLS panel
-is a standalone loopback experiment, and one advisor model was evaluated. See Section IX
+is a standalone loopback experiment, and one advisor model was evaluated in
+the runs kept here (five in the follow-up runs). See Section IX
 (Limitations) of the paper.
 
 ## Privacy redaction
@@ -114,11 +133,11 @@ author. `paper/IEEEtran.cls` is distributed under the LaTeX Project Public Licen
 ## Citation
 
 ```bibtex
-@misc{mkrtchyan2026auditable,
+@misc{mkrtchyan2027auditable,
   author = {Sergey Mkrtchyan},
-  title  = {Auditable by Design: Secure {AI}-Assisted Migration to Post-Quantum Cryptography},
-  year   = {2026},
-  note   = {Manuscript},
+  title  = {Auditable by Design: Authorizing and Verifying {AI}-Assisted Migration to Post-Quantum Cryptography},
+  year   = {2027},
+  note   = {Preprint},
   url    = {https://github.com/b1acksparrow/auditable-by-design}
 }
 ```
